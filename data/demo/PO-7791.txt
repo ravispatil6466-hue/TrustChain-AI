@@ -1,0 +1,8 @@
+DEMONSTRATION DATA - synthetic purchase order
+PURCHASE ORDER
+Purchase Order Number: PO-7791
+Vendor Name: Shadow Traders
+Vendor ID: VND-9999
+PO Amount: ₹2,00,000.00
+Approval Status: Approved
+Approved By: Meera Nair

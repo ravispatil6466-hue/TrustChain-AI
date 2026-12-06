@@ -1,0 +1,10 @@
+DEMONSTRATION DATA - synthetic, not a real invoice
+TAX INVOICE
+Vendor Name: Shadow Traders
+Vendor ID: VND-9999
+Invoice Number: INV-2026-103
+Invoice Date: 10-01-2026
+Due Date: 09/02/2026
+Purchase Order: PO-7791
+Invoice Amount: ₹2,00,000.00
+Bank Account: SBI 11223344556677

@@ -1,0 +1,4 @@
+DEMONSTRATION DATA - synthetic goods receipt note
+GOODS RECEIPT NOTE
+Purchase Order: PO-7788
+Receipt Status: Received in full

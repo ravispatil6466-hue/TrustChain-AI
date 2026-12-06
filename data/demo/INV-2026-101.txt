@@ -1,0 +1,10 @@
+DEMONSTRATION DATA - synthetic, not a real invoice
+TAX INVOICE
+Vendor Name: Acme Industrial Supplies Pvt Ltd
+Vendor ID: VND-1001
+Invoice Number: INV-2026-101
+Invoice Date: 05-01-2026
+Due Date: 04/02/2026
+Purchase Order: PO-7790
+Invoice Amount: ₹3,50,000.00
+Bank Account: HDFC 50100123456789

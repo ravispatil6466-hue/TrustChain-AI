@@ -1,0 +1,8 @@
+DEMONSTRATION DATA - synthetic purchase order
+PURCHASE ORDER
+Purchase Order Number: PO-7788
+Vendor Name: Acme Industrial Supplies Pvt Ltd
+Vendor ID: VND-1001
+PO Amount: ₹7,20,000.00
+Approval Status: Approved
+Approved By: Meera Nair

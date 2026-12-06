@@ -1,0 +1,9 @@
+DEMONSTRATION DATA - synthetic, not a real invoice
+TAX INVOICE
+Vendor Name: Bright Tools LLP
+Vendor ID: VND-2002
+Invoice Number: INV-2026-104
+Invoice Date: 12-01-2026
+Due Date: 11/02/2026
+Invoice Amount: ₹90,000.00
+Bank Account: AXIS 60200987654321

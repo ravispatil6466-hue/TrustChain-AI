@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: sqlite:////app/data/trustchain.db
+      UPLOAD_DIR: /app/data/uploads
+      CORS_ORIGINS: http://localhost:8080
+      SECRET_KEY: ${SECRET_KEY:-replace-this-before-deployment-with-a-random-secret}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    volumes:
+      - trustchain_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  trustchain_data:

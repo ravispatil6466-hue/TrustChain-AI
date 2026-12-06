@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --color-navy-950: #071329;
+  --color-navy-900: #0b1f3f;
+  --color-navy-700: #1b3a6b;
+  --color-mist: #f3f6fa;
+  --color-line: #dbe2ec;
+  --color-signal: #2f6fed;
+}
+body { @apply bg-mist text-slate-900 font-sans antialiased; }
+:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+@keyframes toast-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes drawer-in { from { transform: translateX(-100%); } to { transform: none; } }
+.page-enter { animation: page-in .28s ease-out both; }
+.skeleton { position: relative; overflow: hidden; background: #e8edf4; border-radius: .375rem; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255,255,255,.65), transparent); animation: shimmer 1.4s infinite; }
+.toast-enter { animation: toast-in .2s ease-out both; }
+.drawer-enter { animation: drawer-in .2s ease-out both; }
+html { scroll-behavior: smooth; }
+::selection { background: rgba(47,111,237,.2); }
